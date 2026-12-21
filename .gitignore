@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.mp4
+*.mkv
+*.webm
+*.wav
+__pycache__/
+.venv/
